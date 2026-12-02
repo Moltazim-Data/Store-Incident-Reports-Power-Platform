@@ -1,0 +1,81 @@
+﻿Meldungs_ID,Filialnummer,Filialname,Kategorie,Beschreibung,Prioritaet,Geschaetzte_Kosten_EUR,Status,Gemeldet_von,Gemeldet_am,Erledigt_am
+M-0001,F003,Wien Floridsdorf,Kassa,Selbstbedienungskassa hängt,Niedrig,0,In Bearbeitung,Filialleitung Wien Floridsdorf,2026-10-21 09:00,
+M-0002,F004,Mödling,Kühlung,Tiefkühltruhe tropft,Hoch,650,Erledigt,Filialleitung Mödling,2026-09-05 09:00,2026-09-05 12:22
+M-0003,F002,Wien Meidling,Kühlung,Kühlregal Molkerei zeigt 9 °C,Mittel,0,Erledigt,Filialleitung Wien Meidling,2026-09-29 09:00,2026-09-29 15:41
+M-0004,F003,Wien Floridsdorf,Kühlung,Kühlzelle Alarm piept,Mittel,1500,Erledigt,Filialleitung Wien Floridsdorf,2026-10-08 09:00,2026-10-08 14:43
+M-0005,F004,Mödling,Kühlung,Tiefkühltruhe tropft,Hoch,0,Erledigt,Filialleitung Mödling,2026-10-18 09:00,2026-10-18 18:05
+M-0006,F007,St. Pölten,Reinigung,Glasbruch im Getränkebereich,Mittel,150,Erledigt,Filialleitung St. Pölten,2026-10-11 09:00,2026-10-12 01:56
+M-0007,F004,Mödling,Reinigung,Parkplatz stark verschmutzt,Mittel,150,Offen,Filialleitung Mödling,2026-09-11 09:00,
+M-0008,F002,Wien Meidling,Reinigung,Parkplatz stark verschmutzt,Mittel,0,In Bearbeitung,Filialleitung Wien Meidling,2026-09-16 09:00,
+M-0009,F002,Wien Meidling,Kassa,Kartenterminal Kassa 1 offline,Mittel,80,Erledigt,Filialleitung Wien Meidling,2026-11-11 09:00,2026-11-11 13:07
+M-0010,F008,Wien Donaustadt,Gebäude,Eingangstür schließt nicht richtig,Niedrig,250,Erledigt,Filialleitung Wien Donaustadt,2026-09-09 09:00,2026-09-13 08:43
+M-0011,F005,Wiener Neudorf,Reinigung,Parkplatz stark verschmutzt,Mittel,150,Erledigt,Filialleitung Wiener Neudorf,2026-11-22 09:00,2026-11-23 06:53
+M-0012,F008,Wien Donaustadt,Kühlung,Tiefkühltruhe tropft,Hoch,0,Erledigt,Filialleitung Wien Donaustadt,2026-10-16 09:00,2026-10-16 13:45
+M-0013,F004,Mödling,Kühlung,Kühlzelle Alarm piept,Mittel,900,Erledigt,Filialleitung Mödling,2026-10-21 09:00,2026-10-21 16:15
+M-0014,F003,Wien Floridsdorf,Kassa,Selbstbedienungskassa hängt,Niedrig,80,In Bearbeitung,Filialleitung Wien Floridsdorf,2026-10-26 09:00,
+M-0015,F004,Mödling,Sonstiges,Einkaufswagen-Box beschädigt,Hoch,0,Erledigt,Filialleitung Mödling,2026-09-20 09:00,2026-09-21 17:48
+M-0016,F003,Wien Floridsdorf,Sonstiges,Einkaufswagen-Box beschädigt,Mittel,0,Erledigt,Filialleitung Wien Floridsdorf,2026-10-04 09:00,2026-10-06 03:35
+M-0017,F001,Wien Favoriten,Sonstiges,Einkaufswagen-Box beschädigt,Niedrig,150,Erledigt,Filialleitung Wien Favoriten,2026-10-29 09:00,2026-10-31 05:22
+M-0018,F001,Wien Favoriten,Reinigung,Glasbruch im Getränkebereich,Hoch,0,Erledigt,Filialleitung Wien Favoriten,2026-09-25 09:00,2026-09-25 20:57
+M-0019,F003,Wien Floridsdorf,Kühlung,Kühlregal Molkerei zeigt 9 °C,Hoch,480,Erledigt,Filialleitung Wien Floridsdorf,2026-11-08 09:00,2026-11-08 12:09
+M-0020,F003,Wien Floridsdorf,Reinigung,Glasbruch im Getränkebereich,Mittel,80,Erledigt,Filialleitung Wien Floridsdorf,2026-11-21 09:00,2026-11-22 10:04
+M-0021,F008,Wien Donaustadt,Sonstiges,Einkaufswagen-Box beschädigt,Mittel,0,Erledigt,Filialleitung Wien Donaustadt,2026-11-01 09:00,2026-11-04 06:58
+M-0022,F003,Wien Floridsdorf,Gebäude,Eingangstür schließt nicht richtig,Hoch,1500,Erledigt,Filialleitung Wien Floridsdorf,2026-11-06 09:00,2026-11-10 11:31
+M-0023,F005,Wiener Neudorf,Sicherheit,Alarmanlage meldet Fehler,Niedrig,80,Erledigt,Filialleitung Wiener Neudorf,2026-11-22 09:00,2026-11-23 05:20
+M-0024,F006,Baden,Sicherheit,Notausgang blockiert,Hoch,0,In Bearbeitung,Filialleitung Baden,2026-11-21 09:00,
+M-0025,F008,Wien Donaustadt,Kühlung,Kühlregal Molkerei zeigt 9 °C,Niedrig,0,In Bearbeitung,Filialleitung Wien Donaustadt,2026-10-16 09:00,
+M-0026,F006,Baden,Reinigung,Glasbruch im Getränkebereich,Niedrig,80,Offen,Filialleitung Baden,2026-10-28 09:00,
+M-0027,F008,Wien Donaustadt,Kühlung,Kühlregal Molkerei zeigt 9 °C,Mittel,900,In Bearbeitung,Filialleitung Wien Donaustadt,2026-09-26 09:00,
+M-0028,F006,Baden,Gebäude,Eingangstür schließt nicht richtig,Hoch,0,Offen,Filialleitung Baden,2026-11-22 09:00,
+M-0029,F003,Wien Floridsdorf,Gebäude,Wasserfleck an der Decke im Lager,Niedrig,480,Erledigt,Filialleitung Wien Floridsdorf,2026-10-26 09:00,2026-10-31 15:11
+M-0030,F007,St. Pölten,Kassa,Selbstbedienungskassa hängt,Niedrig,0,Offen,Filialleitung St. Pölten,2026-09-11 09:00,
+M-0031,F003,Wien Floridsdorf,Sonstiges,Preisetiketten-Drucker defekt,Niedrig,150,Erledigt,Filialleitung Wien Floridsdorf,2026-11-18 09:00,2026-11-20 02:13
+M-0032,F002,Wien Meidling,Kühlung,Kühlregal Molkerei zeigt 9 °C,Niedrig,0,Erledigt,Filialleitung Wien Meidling,2026-11-07 09:00,2026-11-07 20:48
+M-0033,F004,Mödling,Kühlung,Kühlregal Molkerei zeigt 9 °C,Mittel,480,Erledigt,Filialleitung Mödling,2026-10-08 09:00,2026-10-08 15:55
+M-0034,F006,Baden,Kühlung,Kühlzelle Alarm piept,Mittel,1500,Erledigt,Filialleitung Baden,2026-10-29 09:00,2026-10-29 21:18
+M-0035,F003,Wien Floridsdorf,Kühlung,Kühlregal Molkerei zeigt 9 °C,Mittel,900,Offen,Filialleitung Wien Floridsdorf,2026-11-07 09:00,
+M-0036,F008,Wien Donaustadt,Kühlung,Kühlzelle Alarm piept,Niedrig,1500,Erledigt,Filialleitung Wien Donaustadt,2026-11-19 09:00,2026-11-19 18:46
+M-0037,F002,Wien Meidling,Gebäude,Wasserfleck an der Decke im Lager,Hoch,120,Erledigt,Filialleitung Wien Meidling,2026-11-11 09:00,2026-11-15 20:24
+M-0038,F001,Wien Favoriten,Gebäude,Lampe Gang 4 defekt,Mittel,1500,In Bearbeitung,Filialleitung Wien Favoriten,2026-09-09 09:00,
+M-0039,F008,Wien Donaustadt,Gebäude,Lampe Gang 4 defekt,Niedrig,1500,Offen,Filialleitung Wien Donaustadt,2026-11-04 09:00,
+M-0040,F004,Mödling,Sonstiges,Preisetiketten-Drucker defekt,Hoch,0,Erledigt,Filialleitung Mödling,2026-10-28 09:00,2026-10-29 23:45
+M-0041,F004,Mödling,Kassa,Selbstbedienungskassa hängt,Mittel,0,Offen,Filialleitung Mödling,2026-11-25 09:00,
+M-0042,F006,Baden,Reinigung,Glasbruch im Getränkebereich,Mittel,0,Offen,Filialleitung Baden,2026-09-19 09:00,
+M-0043,F008,Wien Donaustadt,Kassa,Selbstbedienungskassa hängt,Niedrig,0,Erledigt,Filialleitung Wien Donaustadt,2026-09-21 09:00,2026-09-21 13:42
+M-0044,F007,St. Pölten,Kassa,Selbstbedienungskassa hängt,Mittel,0,In Bearbeitung,Filialleitung St. Pölten,2026-09-26 09:00,
+M-0045,F001,Wien Favoriten,Gebäude,Eingangstür schließt nicht richtig,Mittel,250,Erledigt,Filialleitung Wien Favoriten,2026-10-20 09:00,2026-10-21 15:56
+M-0046,F002,Wien Meidling,Sonstiges,Preisetiketten-Drucker defekt,Mittel,0,Offen,Filialleitung Wien Meidling,2026-09-11 09:00,
+M-0047,F005,Wiener Neudorf,Sicherheit,Notausgang blockiert,Hoch,150,In Bearbeitung,Filialleitung Wiener Neudorf,2026-10-22 09:00,
+M-0048,F003,Wien Floridsdorf,Sicherheit,Alarmanlage meldet Fehler,Niedrig,80,Offen,Filialleitung Wien Floridsdorf,2026-10-25 09:00,
+M-0049,F004,Mödling,Kühlung,Kühlzelle Alarm piept,Mittel,0,Erledigt,Filialleitung Mödling,2026-09-09 09:00,2026-09-09 15:03
+M-0050,F005,Wiener Neudorf,Kassa,Kartenterminal Kassa 1 offline,Hoch,0,Offen,Filialleitung Wiener Neudorf,2026-11-19 09:00,
+M-0051,F004,Mödling,Kühlung,Kühlzelle Alarm piept,Mittel,1500,Offen,Filialleitung Mödling,2026-10-10 09:00,
+M-0052,F005,Wiener Neudorf,Reinigung,Glasbruch im Getränkebereich,Niedrig,80,Erledigt,Filialleitung Wiener Neudorf,2026-10-15 09:00,2026-10-15 17:39
+M-0053,F004,Mödling,Gebäude,Lampe Gang 4 defekt,Hoch,650,In Bearbeitung,Filialleitung Mödling,2026-10-28 09:00,
+M-0054,F005,Wiener Neudorf,Sonstiges,Preisetiketten-Drucker defekt,Mittel,0,Erledigt,Filialleitung Wiener Neudorf,2026-11-28 09:00,2026-12-01 12:55
+M-0055,F006,Baden,Kassa,Kartenterminal Kassa 1 offline,Niedrig,0,Erledigt,Filialleitung Baden,2026-09-07 09:00,2026-09-07 15:56
+M-0056,F001,Wien Favoriten,Kassa,Kartenterminal Kassa 1 offline,Niedrig,150,Offen,Filialleitung Wien Favoriten,2026-09-11 09:00,
+M-0057,F005,Wiener Neudorf,Gebäude,Lampe Gang 4 defekt,Mittel,0,Erledigt,Filialleitung Wiener Neudorf,2026-09-06 09:00,2026-09-07 09:23
+M-0058,F006,Baden,Sonstiges,Einkaufswagen-Box beschädigt,Hoch,80,Erledigt,Filialleitung Baden,2026-10-02 09:00,2026-10-03 14:10
+M-0059,F008,Wien Donaustadt,Kassa,Kassa 2 druckt keinen Bon,Mittel,0,Erledigt,Filialleitung Wien Donaustadt,2026-10-06 09:00,2026-10-06 16:11
+M-0060,F002,Wien Meidling,Kassa,Selbstbedienungskassa hängt,Mittel,0,Erledigt,Filialleitung Wien Meidling,2026-09-19 09:00,2026-09-19 12:45
+M-0061,F003,Wien Floridsdorf,Kühlung,Tiefkühltruhe tropft,Niedrig,650,Offen,Filialleitung Wien Floridsdorf,2026-11-24 09:00,
+M-0062,F003,Wien Floridsdorf,Kühlung,Kühlzelle Alarm piept,Niedrig,1500,In Bearbeitung,Filialleitung Wien Floridsdorf,2026-09-06 09:00,
+M-0063,F001,Wien Favoriten,Kühlung,Kühlzelle Alarm piept,Mittel,120,Erledigt,Filialleitung Wien Favoriten,2026-11-27 09:00,2026-11-27 11:51
+M-0064,F002,Wien Meidling,Kassa,Selbstbedienungskassa hängt,Niedrig,0,Erledigt,Filialleitung Wien Meidling,2026-10-19 09:00,2026-10-19 15:06
+M-0065,F005,Wiener Neudorf,Kühlung,Kühlzelle Alarm piept,Mittel,0,In Bearbeitung,Filialleitung Wiener Neudorf,2026-09-01 09:00,
+M-0066,F002,Wien Meidling,Kühlung,Kühlregal Molkerei zeigt 9 °C,Hoch,0,Offen,Filialleitung Wien Meidling,2026-10-31 09:00,
+M-0067,F008,Wien Donaustadt,Kühlung,Kühlregal Molkerei zeigt 9 °C,Niedrig,0,Erledigt,Filialleitung Wien Donaustadt,2026-11-03 09:00,2026-11-03 18:47
+M-0068,F004,Mödling,Reinigung,Parkplatz stark verschmutzt,Mittel,80,Erledigt,Filialleitung Mödling,2026-09-10 09:00,2026-09-11 19:45
+M-0069,F003,Wien Floridsdorf,Reinigung,Glasbruch im Getränkebereich,Mittel,150,Erledigt,Filialleitung Wien Floridsdorf,2026-09-02 09:00,2026-09-03 17:11
+M-0070,F005,Wiener Neudorf,Reinigung,Glasbruch im Getränkebereich,Mittel,150,Erledigt,Filialleitung Wiener Neudorf,2026-11-30 09:00,2026-12-01 20:37
+M-0071,F002,Wien Meidling,Kassa,Kartenterminal Kassa 1 offline,Hoch,150,Erledigt,Filialleitung Wien Meidling,2026-10-31 09:00,2026-10-31 14:14
+M-0072,F007,St. Pölten,Sonstiges,Einkaufswagen-Box beschädigt,Niedrig,0,Erledigt,Filialleitung St. Pölten,2026-09-27 09:00,2026-09-28 07:30
+M-0073,F003,Wien Floridsdorf,Sonstiges,Preisetiketten-Drucker defekt,Niedrig,80,Offen,Filialleitung Wien Floridsdorf,2026-11-17 09:00,
+M-0074,F008,Wien Donaustadt,Gebäude,Lampe Gang 4 defekt,Hoch,0,Offen,Filialleitung Wien Donaustadt,2026-10-21 09:00,
+M-0075,F003,Wien Floridsdorf,Kassa,Kartenterminal Kassa 1 offline,Mittel,80,Erledigt,Filialleitung Wien Floridsdorf,2026-10-24 09:00,2026-10-24 12:59
+M-0076,F007,St. Pölten,Sicherheit,Alarmanlage meldet Fehler,Niedrig,0,In Bearbeitung,Filialleitung St. Pölten,2026-09-16 09:00,
+M-0077,F002,Wien Meidling,Kassa,Kartenterminal Kassa 1 offline,Mittel,0,Erledigt,Filialleitung Wien Meidling,2026-10-21 09:00,2026-10-21 13:40
+M-0078,F005,Wiener Neudorf,Sonstiges,Einkaufswagen-Box beschädigt,Hoch,80,Erledigt,Filialleitung Wiener Neudorf,2026-09-14 09:00,2026-09-15 11:43
+M-0079,F006,Baden,Kassa,Selbstbedienungskassa hängt,Niedrig,150,Offen,Filialleitung Baden,2026-09-25 09:00,
+M-0080,F004,Mödling,Kassa,Selbstbedienungskassa hängt,Hoch,150,Erledigt,Filialleitung Mödling,2026-09-11 09:00,2026-09-11 16:01

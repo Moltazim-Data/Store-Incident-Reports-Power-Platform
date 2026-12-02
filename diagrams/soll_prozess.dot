@@ -1,0 +1,6 @@
+digraph G{graph[rankdir=LR,fontname="Helvetica",fontsize=11,pad=0.3,nodesep=0.35,ranksep=0.4];node[fontname="Helvetica",fontsize=10,shape=box,style="rounded,filled",fillcolor="#F2F4F5",color="#0E1114"];edge[color="#0E1114",arrowsize=0.7,fontname="Helvetica",fontsize=9];s[shape=circle,label="",width=.3,fillcolor="#0E1114"];
+a[label="Power App:\nMeldung + Foto\n(< 60 s)",fillcolor="#E7F1FB"];l[label="SharePoint-\nListe",fillcolor="#E5F4E4"];
+c[label="Kosten\n> 500 €?",shape=diamond,fillcolor="#F9EEDA"];ap[label="Freigabe\nFilialbetreuung",fillcolor="#EFEDFF"];
+r[label="Flow: an Team\nje Kategorie",fillcolor="#E5F4E4"];t[label="Team erledigt,\nStatus = Erledigt"];m[label="Filiale bekommt\nautomatisch Info",fillcolor="#E5F4E4"];
+bi[label="Power BI:\nSLA & Kennzahlen",fillcolor="#E7F1FB"];bot[label="Copilot:\nFragen der Filiale",fillcolor="#E7F1FB"];e2[shape=doublecircle,label="",width=.25,fillcolor="#0E1114"];
+s->a->l->c; c->ap[label="ja"]; ap->r[label="freigegeben"]; c->r[label="nein"]; r->t->m->e2; l->bi[style=dashed]; bot->a[style=dashed,label="hilft"];}
