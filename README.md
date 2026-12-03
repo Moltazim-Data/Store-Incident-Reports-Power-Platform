@@ -1,5 +1,7 @@
 # Store Incident Reports – Microsoft Power Platform
 
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Practice project: digitalising how retail stores report incidents (cooling, cash desk, building, IT …) with **SharePoint, Power Apps, Power Automate, Copilot Studio and Power BI**.
 
 **Scenario (fictional chain "Frischmarkt", 8 stores):** today, store managers report damage by phone and email and the office forwards it by hand. Nobody sees the status, urgent cases get lost, and there are no KPIs.
@@ -32,6 +34,9 @@ Practice project: digitalising how retail stores report incidents (cooling, cash
 SharePoint Online · Power Apps (Canvas, Power Fx) · Power Automate · Copilot Studio · Power BI (DAX)
 
 All data is fictional sample data.
+
+## License
+MIT – see [LICENSE](LICENSE). Sample data only.
 
 ---
 
