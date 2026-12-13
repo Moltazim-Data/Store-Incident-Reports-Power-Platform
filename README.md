@@ -12,6 +12,29 @@ Practice project: digitalising how retail stores report incidents (cooling, cash
 |---|---|
 | ![As-is](diagrams/ist_prozess.png) | ![To-be](diagrams/soll_prozess.png) |
 
+## Build status – implemented in a Microsoft 365 test tenant (Dec 2026)
+
+| Part | Status |
+|---|---|
+| SharePoint site *Filialmeldungen* with lists **Meldungen**, **Kategorien** (team + SLA per category), **Meldungen_Historie** | ✅ built |
+| Canvas app **Filialmeldung**: create, browse and view reports | ✅ built |
+| Flow **Meldung routen und freigeben**: new report → look up team + SLA in *Kategorien* → e-mail to the team → set status *In Bearbeitung* and responsible team | ✅ built and tested end to end |
+| Power BI report (Power Query cleaning, KPI cards) | 🟡 in progress |
+| Approval above €500, daily reminder, done-date flow, Copilot Studio FAQ agent | 📄 designed in the build guides, not built yet |
+
+### Screenshots
+
+| | |
+|---|---|
+| **Power App – report details** ![](screenshots/01_power_app_report.png) | **Power App editor – SharePoint data source** ![](screenshots/02_power_app_editor_data.png) |
+| **SharePoint – categories with team and SLA** ![](screenshots/03_sharepoint_kategorien.png) | **SharePoint – reports list** ![](screenshots/04_sharepoint_meldungen.png) |
+| **Flow run – all steps succeeded** ![](screenshots/05_flow_run_succeeded.png) | **Flow – e-mail step** ![](screenshots/06_flow_send_email.png) |
+| **Flow – update item (status + responsible team)** ![](screenshots/07_flow_update_item.png) | **Result – e-mail to the responsible team** ![](screenshots/08_outlook_notification.png) |
+| **Result – status set automatically** ![](screenshots/09_sharepoint_status_updated.png) | **Power Query – cleaned report data** ![](screenshots/10_power_query_meldungen.png) |
+| **Power BI – first KPI cards (work in progress)** ![](screenshots/11_power_bi_kpi_cards_wip.png) | |
+
+**Lesson learned:** a test run failed because the Outlook connection had expired. The run history showed the failing step; after re-authenticating the connection and re-testing, all steps succeeded. In production this calls for monitoring and failure alerts (see the error-handling design in `03_power_automate`).
+
 ## Contents
 
 | Folder | Content |
@@ -42,5 +65,7 @@ MIT – see [LICENSE](LICENSE). Sample data only.
 
 ### 🇩🇪 Kurzfassung
 Übungsprojekt: Digitalisierung von Filialmeldungen (Kühlung, Kassa, Gebäude, IT) mit SharePoint, Power Apps, Power Automate (Weiterleitung und Freigabe ab 500 €), Copilot Studio und Power BI. Mit Ist-/Soll-Prozess, Anforderungen, Testfällen und Citizen-Development-Leitfaden. Fiktive Musterdaten.
+
+**Umgesetzt (Dez. 2026, Microsoft-365-Testumgebung):** SharePoint-Listen, Canvas-App und ein Flow, der bei jeder neuen Meldung das zuständige Team und die SLA nachschlägt, das Team per E-Mail informiert und den Status auf „In Bearbeitung" setzt – siehe Screenshots oben. Power BI ist in Arbeit; Freigabe ab 500 €, Erinnerungs-Flow und Copilot-Agent sind konzipiert.
 
 Author: Abdelhamid Moltazim · [moltazimdata.com](https://moltazimdata.com)
